@@ -1,26 +1,28 @@
-# Hey there! 👋 I'm Vedika
+# Hi, I'm Vedika Sonje
 
-🎓 First-Year Computer Engineering Student
+I'm a Computer Engineering student interested in software development and problem-solving.
 
-💻 Currently learning C and C++
+### Currently learning
+- C programming
+- C++
+- Data Structures and Algorithms
+- Git and GitHub
 
-🌱 Exploring Software Development and Computer Science.
+### What I'm working towards
+- Strengthening my programming fundamentals
+- Building practical projects
+- Exploring different areas of software development
 
-🔭 Working on improving my programming and problem-solving skills.
-
-🎯 My Goals:
-- Build real-world projects.
-- Participate in hackathons.
-- Connect with developers and tech communities.
-- Explore internships and freelance opportunities.
-
-### 🛠️ Languages & Tools
+### Technologies
 - C
 - C++ (Learning)
 - Git & GitHub (Learning)
 - VS Code
 
-### 📫 Connect with me
-- LinkedIn: www.linkedin.com/in/vedika-sonje-b2758a459
+### Connect
+- LinkedIn: https://www.linkedin.com/in/vedika-sonje-b2758a459
 
-**Learning, building and growing one step at a time! 🚀**
+
+
+
+
