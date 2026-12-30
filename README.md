@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey there! 👋 I'm Vedika
 
-<!--
-**vedikasonje37-tech/vedikasonje37-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Computer Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently learning C and C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Exploring Software Development and Computer Science.
+
+🔭 Working on improving my programming and problem-solving skills.
+
+🎯 My Goals:
+- Build real-world projects.
+- Participate in hackathons.
+- Connect with developers and tech communities.
+- Explore internships and freelance opportunities.
+
+### 🛠️ Languages & Tools
+- C
+- C++ (Learning)
+- Git & GitHub (Learning)
+- VS Code
+
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/vedika-sonje-b2758a459
+
+**Learning, building and growing one step at a time! 🚀**
